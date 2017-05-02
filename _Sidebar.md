@@ -10,7 +10,7 @@
 * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable)
 
 ## [Builder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Builder)
-* [Item](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemBuilder)
+* [ItemBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemBuilder)
 * [MonsterBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/MonsterBuilder)
 * [SlayerMonsterBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonsterBuilder)
 * [DropTableBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTableBuilder)
