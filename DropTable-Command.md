@@ -8,7 +8,7 @@ Returns a droptable with expected item value (taking into account item rarity an
 
 `\droptable` and `\dt` are equivalent.
 
-The optional args are:
+### Optional args
 
 * `--sort:[!](a|v)`:
 
