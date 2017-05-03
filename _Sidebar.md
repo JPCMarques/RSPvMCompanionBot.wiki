@@ -11,6 +11,7 @@
 * [SlayerMaster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMaster)
 * [SlayerMasterAssignment](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMasterAssignment)
 * [SlayerMonster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonster)
+* [SlayerArchetype](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerArchetype)
 
 ## Builders
 * [ItemBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemBuilder)
