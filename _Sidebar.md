@@ -8,9 +8,9 @@
 * [Charm](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Charm)
 * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable)
 * [Monster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Monster)
-* [SlayerMonster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonster)
 * [SlayerMaster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMaster)
 * [SlayerMasterAssignment](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMasterAssignment)
+* [SlayerMonster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonster)
 
 ## Builders
 * [ItemBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemBuilder)
