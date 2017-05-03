@@ -12,7 +12,7 @@ Returns a droptable with expected item value (taking into account item rarity an
 
 * `--sort:[!](a|v|d)`:
 
-  Sorts the drop table's items according to `a`lphabetical order, `d`rop rate, or by `v`alue. If `!` precedes `a` or `v`, the order is reversed. By default, the order goes from lowest to highest value/drop rate, and from a-z.
+  Sorts the drop table's items according to `a`lphabetical order, `d`rop rate, or by `v`alue. If `!` precedes `a`, `v` or `d` the order is reversed. By default, the order goes from lowest to highest value/drop rate, and from a-z.
 
 * `--charms`/`--charmsX`:
 
