@@ -1,3 +1,3 @@
 | Variable   | Type   | Function                                   |
 |:----------:|:------:|:------------------------------------------:|
-| slayerMaster | [SlayerMaster](../SlayerMaster) | a |
+| slayerMaster | [SlayerMaster](./SlayerMaster) | a |
