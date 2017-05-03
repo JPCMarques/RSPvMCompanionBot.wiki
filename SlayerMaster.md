@@ -3,7 +3,7 @@
 | name       | string | Name of the slayer master. |
 | slayerLvl  | int | Slayer level required to access the master. |
 | totalWeight | int | Total weight of tasks the master assigns. |
-| assignments | [Dictionary][Dict]<[SlayerMasterAssignment][SMALink], int> | Tasks this master can assign, mapped to their respective weights. |
+| assignments | [Dictionary][DictLink]<[SlayerMasterAssignment][SMALink], int> | Tasks this master can assign, mapped to their respective weights. |
 
 
 
