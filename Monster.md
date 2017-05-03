@@ -7,7 +7,7 @@
 | thumbUrl   | string | Link to the monster's thumbnail.           |
 | hp         | int    | The monster's health points.               |
 | combatExp  | float  | Combat exp gained by killing this monster. |
-| dropTable  | [ICollection][ICollectionlink]<[DropTable][DTLink]> | List of the monster's drop tables. |
+| dropTables  | [ICollection][ICollectionlink]<[DropTable][DTLink]> | List of the monster's drop tables. |
 
 
 
