@@ -6,9 +6,11 @@
 ## [Core Classes](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Core-Classes)
 * [Item](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Item)
 * [Charm](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Charm)
+* [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable)
 * [Monster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Monster)
 * [SlayerMonster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonster)
-* [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable)
+* [SlayerMaster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMaster)
+* [SlayerMasterAssignment](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMasterAssignment)
 
 ## Builders
 * [ItemBuilder](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemBuilder)
