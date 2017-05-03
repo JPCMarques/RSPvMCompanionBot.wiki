@@ -1,0 +1,1 @@
+Classes responsible for creating instances of the core objects, from the [translated JSON](Translators).
