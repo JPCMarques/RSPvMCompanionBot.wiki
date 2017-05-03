@@ -3,7 +3,7 @@
 ## Commands
 * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable-Command)
 
-## Core Classes
+## [Core Classes](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Core-Classes)
 * [Item](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Item)
 * [Monster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Monster)
 * [SlayerMonster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonster)
