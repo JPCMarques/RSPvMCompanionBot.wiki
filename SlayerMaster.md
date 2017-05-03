@@ -1,0 +1,11 @@
+| Variable   | Type   | Function                                   |
+|:----------:|:------:|:------------------------------------------:|
+| name       | string | Name of the slayer master. |
+| slayerLvl  | int | Slayer level required to access the master. |
+| totalWeight | int | Total weight of tasks the master assigns. |
+| assignments | [ICollection][ICollectionLink]<[SlayerMasterAssignment][SMALink]> | Tasks this master can assign |
+
+
+
+[ICollectionLink]: https://msdn.microsoft.com/pt-br/library/92t2ye13(v=vs.110).aspx
+[SMALink]: https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMasterAssignment
