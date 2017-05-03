@@ -1,6 +1,6 @@
 ## [Home](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/)
 
-## Commands
+## [Commands](Commands)
 * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable-Command)
 
 ## [Core Classes](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Core-Classes)
