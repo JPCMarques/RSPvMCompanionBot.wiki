@@ -13,7 +13,12 @@
 * [SlayerMonster](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerMonster)
 * [SlayerArchetype](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/SlayerArchetype)
 
-## [Builder](Builder)
+## [Builders](Builders)
+* [ItemBuilder](ItemBuilder)
+* [CharmBuilder](CharmBuilder)
+* [MonsterBuilder](MonsterBuilder)
+* [SlayerMosnterBuilder](SlayerMonsterBuilder)
+* [DropTableBuilder](DropTableBuilder)
 
 ## Caches
 * [ItemCache](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemCache)
