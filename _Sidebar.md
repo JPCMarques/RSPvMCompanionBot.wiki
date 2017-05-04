@@ -14,24 +14,8 @@
 * [SlayerArchetype](SlayerArchetype)
 
 ## [Builders](Builders)
-* [ItemBuilder](ItemBuilder)
-* [CharmBuilder](CharmBuilder)
-* [DropTableBuilder](DropTableBuilder)
-* [MonsterBuilder](MonsterBuilder)
-* [SlayerMasterBuilder](SlayerMasterBuilder)
-* [SlayerMasterAssignmentBuilder](SlayerMasterAssignmentBuilder)
-* [SlayerMosnterBuilder](SlayerMonsterBuilder)
-* [SlayerArchetypeBuilder](SlayerArchetypeBuilder)
 
 ## [Patterns](Patterns)
-* [ItemPattern](ItemPattern)
-* [CharmPattern](CharmPattern)
-* [DropTablePattern](DropTablePattern)
-* [MonsterPattern](MonsterPattern)
-* [SlayerMasterPattern](SlayerMasterPattern)
-* [SlayerMasterAssignmentPattern](SlayerMasterAssignmentPattern)
-* [SlayerMonsterPattern](SlayerMonsterPattern)
-* [SlayerArchetypePattern](SlayerArchetypePattern)
 
 ## Caches
 * [ItemCache](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemCache)
