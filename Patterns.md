@@ -1,0 +1,1 @@
+Patterns map the object's properties into regex's to be used in the [Translators](Translators), to parse the data from the wiki. 
