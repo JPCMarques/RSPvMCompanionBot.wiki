@@ -7,6 +7,7 @@
 * [Item](Item)
 * [Charm](Charm)
 * [DropTable](DropTable)
+* [DropTableLine](DropTableLine)
 * [Monster](Monster)
 * [SlayerMaster](SlayerMaster)
 * [SlayerMasterAssignment](SlayerMasterAssignment)
