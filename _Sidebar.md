@@ -12,7 +12,7 @@
 * [SlayerMaster](SlayerMaster)
 * [SlayerMasterAssignment](SlayerMasterAssignment)
 * [SlayerMonster](SlayerMonster)
-* [SlayerArchetype](SlayerArchetype)
+* [Archetype](Archetype)
 
 ## [Builders](Builders)
 
