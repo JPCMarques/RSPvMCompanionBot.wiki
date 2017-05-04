@@ -17,10 +17,7 @@
 
 ## [Patterns](Patterns)
 
-## Caches
-* [ItemCache](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ItemCache)
-* [DropTableCache](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTableCache)
-* [MonsterCache](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/MonsterCache)
+## [Caches](Caches)
 
 ## Utility Classes
 * [NumberConverter](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/NumberConverter)
