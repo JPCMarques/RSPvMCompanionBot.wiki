@@ -22,5 +22,5 @@
 
 ## Utility Classes
 * [NumberConverter](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/NumberConverter)
-* [ArgumentDecomposer](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/ArgumentDecomposer)
+* [CommandDecomposer](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/CommandDecomposer)
 * [RawDataFetcher](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/RawDataFetcher)
