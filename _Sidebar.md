@@ -1,7 +1,10 @@
 ## [Home](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/)
 
 ## [Commands](Commands)
-* [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable-Command)
+
+* Available Commands:
+  
+  * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable-Command)
 
 ## [Core Classes](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Core-Classes)
 * [Item](Item)
@@ -22,5 +25,4 @@
 
 ## Utility Classes
 * [NumberConverter](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/NumberConverter)
-* [CommandDecomposer](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/CommandDecomposer)
 * [RawDataFetcher](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/RawDataFetcher)
