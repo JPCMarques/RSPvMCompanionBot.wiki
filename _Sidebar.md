@@ -2,8 +2,7 @@
 
 ## [Commands](Commands)
 
-* Available Commands:
-  
+* Available 
   * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable-Command)
 
 ## [Core Classes](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/Core-Classes)
