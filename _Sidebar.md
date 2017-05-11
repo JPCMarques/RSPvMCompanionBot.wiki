@@ -1,7 +1,12 @@
 ## [Home](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/)
 
 ## [Commands](Commands)
-
+* [ArgumentSpecification](ArgumentSpecification)
+* [ArgumentDataMatches](ArgumentDataMatches)
+* [ArgumentData](ArgumentData) 
+* [Command](Command)
+* [CommandRecognizer](CommandRecognizer)
+* [InputDecomposer](InputDecomposer)
 * Available 
   * [DropTable](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/DropTable-Command)
 
@@ -24,4 +29,4 @@
 
 ## Utility Classes
 * [NumberConverter](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/NumberConverter)
-* [RawDataFetcher](https://github.com/JPCMarques/RSPvMCompanionBot/wiki/RawDataFetcher)
+* [DictionaryBridger](DictionaryBridger)
